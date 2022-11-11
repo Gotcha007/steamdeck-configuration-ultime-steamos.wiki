@@ -6,7 +6,7 @@
 * Ce guide est un matériel de référence fourni par la communauté que vous pouvez choisir de suivre à vos propres risques - et aux risques de votre matériel.
 * Nous ne sommes pas responsables de tout dommage que cela peut ou ne peut pas causer. En général, dans ce guide, un avertissement est donné sur des tâches spécifiques qui présentent un risque.
 
-Les raccourcis du Steam Deck
+### Les raccourcis du Steam Deck
 Ce qui suit vous permettra de connaître certaines fonctions de raccourci courantes du Steam Deck qui vous seront utiles à mesure que vous en apprendrez davantage sur l'appareil :
 
 Steam + B (appui long) Forcer l'arrêt du jeu
