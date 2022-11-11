@@ -20,9 +20,11 @@ Ce qui suit vous permettra de connaître certaines fonctions de raccourci couran
 * Steam + Bouton droit du Stick Souris Joystick
 * Steam + Stick gauche Haut Augmentation de la luminosité de l'écran
 * Steam + Stick gauche vers le bas Diminution de la luminosité de l'écran
-* Steam + bouton droit du D-Pad Touche d'entrée
-* Steam + bouton bas du D-Pad Touche Tabulation
+* Steam + Bouton droit du D-Pad Touche d'entrée
+* Steam + Bouton bas du D-Pad Touche Tabulation
 * Steam + Bouton D-Pad gauche Touche Escape
+
+Note : vous pouvez remplacer le bouton Steam par le bouton ... pour la saisie des raccourcis. Par exemple ... + X fera également apparaître le clavier virtuel.
 
 ### Spécifications
 ***
