@@ -33,11 +33,10 @@ Les spécifications du Steam Deck sont les suivantes :
 * Puissance de l'APU : 4-15W
 * RAM : 16 Go de RAM LPDDR5 embarquée (5500 MT/s quadruple canaux 32 bits)
 
-**STOCKAGE**
+**STOCKAGE DISPONIBLE**
 * 64 Go eMMC (PCIe Gen 2 x1)
 * 256 Go de SSD NVMe (PCIe Gen 3 x4 ou PCIe Gen 3 x2*)
 * 512 Go de SSD NVMe haute vitesse (PCIe Gen 3 x4 ou PCIe Gen 3 x2*)
-* Tous les modèles utilisent des modules m.2 2230 sockés (non prévus pour le remplacement par l'utilisateur final)
 * Tous les modèles comprennent un emplacement pour carte microSD haute vitesse
 
 **AFFICHAGE**
